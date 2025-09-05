@@ -1,0 +1,98 @@
+ 
+    :root {
+      --gold: #FFD700;
+      --header: #222;
+      --main: #111;
+      --text: #eaeaea;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+
+    body {
+      margin: 0;
+      font-family: system-ui, Arial, sans-serif;
+      background: var(--main); 
+      color: var(--text);
+    }
+ 
+                    /* Customização do cabeçalho */   
+    header.header {
+      background: var(--header);
+      text-align: center;
+      padding: 40px 16px;
+      border-bottom: 3px solid var(--gold); 
+    }
+
+    h1.titulo {
+      margin: 0 0 12px;
+      font-size: clamp(2.2rem, 6vw, 5rem);
+      letter-spacing: 2px;
+      color: var(--gold);
+      text-shadow: 3px 3px 0 #960000;
+      font-weight: 800;
+      
+    }
+
+    p.slogan {
+      margin: 0;
+      opacity: .9;
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      font-family: "Story Script", sans-serif;
+    }
+
+                /* Customização do corpo do site */
+    main.conteudo {
+      background: var(--main);
+      padding: 40px 16px 80px;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    img.imagem {
+      max-width: min(900px, 90%);
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.45);
+    }
+
+    .texto {
+        text-align: center;        
+        color: #efdfbb;            
+        font-size: 1.25rem;        
+        margin-top: 20px;           
+        max-width: 800px;           
+        line-height: 1.5; 
+        font-family: "Story Script", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+         
+    }
+
+            /* Customização do rodapé */
+    .footer {
+        background-color: #222;             
+        border-top: 3px solid #FFD700;      
+        padding: 20px 16px;
+        text-align: center;
+     }
+
+    .footer-section {
+        margin-bottom: 10px;                
+    }
+
+    .footer-text {
+        color: #FFD700;
+        font-size: 1rem;                    
+        margin: 0;
+    }
+
+    .footer a {
+        color: #FFD700;
+        text-decoration: none;
+        margin: 0 5px;
+    }
+
+    .footer a:hover {
+        text-decoration: underline;         
+    }
